@@ -1,0 +1,7 @@
+﻿Part,Link,Cost,Notes
+GPU Blade fabrication parts,jlcpcb.com,30.12,More Detailed BOM in root folder
+Carrier board fabrication parts,jlcpcb.com,39,More Detailed BOM in root folder
+"Fabrication fees (PCB fees, PCBA fees, etc)",jlcpcb.com,220.63,
+ST-Link debugger,https://www.aliexpress.com/item/1005008313453204.html?spm=a2g0o.productlist.main.3.47b845b4cAfoq2&algo_pvid=dba651d8-9a3b-407d-9171-dd8420697db6&algo_exp_id=dba651d8-9a3b-407d-9171-dd8420697db6-2&pdp_ext_f=%7B%22order%22%3A%22275%22%2C%22spu_best_type%22%3A%22price%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21SGD%2110.48%213.25%21%21%2151.64%2116.01%21%400b08c0c217962125019368989e109f%2112000044580255954%21sea%21SG%210%21ABX%211%210%21n_tag%3A-29910%3Bd%3A1ce5a7e1%3Bm03_new_user%3A-29895&curPageLogUid=3OUA29eVkDgp&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005008313453204%7C_p_origin_prod%3A,12,"On sale currently, price adjusted for off sale price"
+Shipping for PCB,jlcpcb.com,9.84,Cheapest Option is UPS
+,Total,311.59,

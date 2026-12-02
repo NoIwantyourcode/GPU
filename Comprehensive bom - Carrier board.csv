@@ -1,0 +1,33 @@
+JLCPCB BOM Tool - BOM Matching,,,,,,,,,,
+BOM name?bom-JLCPCB Assembly Order.xlsx,,,,,,,,,,
+PCB Assembled Qty?5,,,,,,,,,,
+Your BOM,,,,,Order Information,,,,,
+Designator,Comment,Part # ,Manufacturer,Category,JLCPCB Part #,Product link,Lib Type,Qty,Source,Total Price ($)
+Capacitors,0.1uF,CC0603KRX7R9BB104,YAGEO,Multilayer Ceramic Capacitors MLCC - SMD/SMT,C14663,https://jlcpcb.com/partdetail/YAGEO-CC0603KRX7R9BB104/C14663,Basic,61,61 JLCPCB,0.3111
+Capacitors,1uF,CL10A105KB8NNNC,Samsung Electro-Mechanics,Multilayer Ceramic Capacitors MLCC - SMD/SMT,C15849,https://jlcpcb.com/partdetail/16531-CL10A105KB8NNNC/C15849,Basic,20,20 JLCPCB,0.174
+Capacitors,22uF,CL10A226MQ8NRNC,Samsung Electro-Mechanics,Multilayer Ceramic Capacitors MLCC - SMD/SMT,C59461,https://jlcpcb.com/partdetail/60514-CL10A226MQ8NRNC/C59461,Basic,20,20 JLCPCB,0.44
+Capacitors,10uF,CL10A106KP8NNNC,Samsung Electro-Mechanics,Multilayer Ceramic Capacitors MLCC - SMD/SMT,C19702,https://jlcpcb.com/partdetail/20411-CL10A106KP8NNNC/C19702,Basic,20,20 JLCPCB,0.222
+Capacitors,4.7nF,0603B472K500NT,FH (Guangdong Fenghua Advanced Tech),Multilayer Ceramic Capacitors MLCC - SMD/SMT,C53987,https://jlcpcb.com/partdetail/55004-0603B472K500NT/C53987,Basic,20,20 JLCPCB,0.086
+Capacitors,47pF,CL10C470JB8NNNC,Samsung Electro-Mechanics,Multilayer Ceramic Capacitors MLCC - SMD/SMT,C1671,https://jlcpcb.com/partdetail/2023-CL10C470JB8NNNC/C1671,Basic,20,20 JLCPCB,0.12
+Capacitors,2.2uF,CL10A225KO8NNNC,Samsung Electro-Mechanics,Multilayer Ceramic Capacitors MLCC - SMD/SMT,C23630,https://jlcpcb.com/partdetail/24366-CL10A225KO8NNNC/C23630,Basic,20,20 JLCPCB,0.158
+Capacitors,15pF,CL10C150JB8NNNC,Samsung Electro-Mechanics,Multilayer Ceramic Capacitors MLCC - SMD/SMT,C1644,https://jlcpcb.com/partdetail/1996-CL10C150JB8NNNC/C1644,Basic,20,20 JLCPCB,0.222
+Diode,SS54,SS54,MDD(Microdiode Semiconductor),Schottky Diodes,C22452,https://jlcpcb.com/partdetail/MDD_Microdiode_Semiconductor-SS54/C22452,Basic,6,6 JLCPCB,0.2616
+Diode,SMAJ24A,SMAJ24A,RUILON(Shenzhen Ruilongyuan Elec),ESD And Surge Protection (TVS/ESD),C10769,https://jlcpcb.com/partdetail/11313-SMAJ24A/C10769,Extended,6,6 JLCPCB,0.4734
+LEDs,LED,KT-0603W,Hubei KENTO Elec,LED Indication - Discrete,C2290,https://jlcpcb.com/partdetail/Hubei_KENTOElec-KT0603W/C2290,Basic,20,20 JLCPCB,0.246
+USB-C connector,USB_C_Receptacle,TYPE-C-31-M-12,Korean Hroparts Elec,USB Connectors,C165948,https://jlcpcb.com/partdetail/Korean_HropartsElec-TYPE_C_31_M12/C165948,Extended,2,2 JLCPCB,0.3744
+M.2 Connector,Bus_M.2_Socket_B,MLD-NGFF-B-4.2H,Minlenda,,C52766532,https://jlcpcb.com/partdetail/Minlenda-MLD_NGFF_B_42H/C52766532,Extended,10,10 JLCPCB,3.784
+Inductor,10uH,#B952AS-H-100M=P3,Murata Electronics,Power Inductors,C160942,https://jlcpcb.com/partdetail/MurataElectronics-B952AS_H_100MP3/C160942,Extended,2,2 JLCPCB,0.9242
+Resistors,10K,0603WAF1002T5E,UNI-ROYAL(Uniroyal Elec),Chip Resistor - Surface Mount,C25804,https://jlcpcb.com/partdetail/26547-0603WAF1002T5E/C25804,Basic,46,46 JLCPCB,0.0782
+Resistors,162k,1RC0603F1623,SAE,,C54531236,https://jlcpcb.com/partdetail/SAE-1RC0603F1623/C54531236,Extended,20,20 JLCPCB,0.04
+Resistors,31.6K,FRC0603F3162TS,FOJAN,Chip Resistor - Surface Mount,C2933196,https://jlcpcb.com/partdetail/FOJAN-FRC0603F3162TS/C2933196,Extended,20,20 JLCPCB,0.034
+Resistors,10.1K,TNPW060310K1BEEA,Vishay Intertech,Chip Resistor - Surface Mount,C4353204,https://jlcpcb.com/partdetail/VishayIntertech-TNPW060310K1BEEA/C4353204,Extended,5,5 JLCPCB,0.413
+Resistors,1K,0603WAF1001T5E,UNI-ROYAL(Uniroyal Elec),Chip Resistor - Surface Mount,C21190,https://jlcpcb.com/partdetail/21904-0603WAF1001T5E/C21190,Basic,20,20 JLCPCB,0.03
+Resistors,330,0603WAF3300T5E,UNI-ROYAL(Uniroyal Elec),Chip Resistor - Surface Mount,C23138,https://jlcpcb.com/partdetail/23865-0603WAF3300T5E/C23138,Basic,20,20 JLCPCB,0.04
+Pushbutton,SW_Push,TS-1187A-B-A-B,XKB Connection,Tactile Switches,C318884,https://jlcpcb.com/partdetail/XKBConnection-TS_1187A_B_AB/C318884,Basic,10,10 JLCPCB,0.197
+74HC138,74HC138,74HC138,GR,"Signal Switches, Multiplexers, Decoders",C18164491,https://jlcpcb.com/partdetail/GR-74HC138/C18164491,Extended,20,20 JLCPCB,1.452
+Power Delivery chip,CH224K,CH224A,WCH(Jiangsu Qin Heng),,C42459160,https://jlcpcb.com/partdetail/WCH_Jiangsu_Qin_Heng-CH224A/C42459160,Extended,2,2 JLCPCB,0.8848
+Buck converter,TPS54560BDDA,TPS54560BDDA,Texas Instruments,DC-DC Converters,C1355654,https://jlcpcb.com/partdetail/TexasInstruments-TPS54560BDDA/C1355654,Extended,2,2 JLCPCB,3.5358
+74LVC125AD,74LVC125AD,74LVC125AD,MDD(Microdiode Semiconductor),,C53552914,https://jlcpcb.com/partdetail/56738111-74LVC125AD/C53552914,Extended,10,10 JLCPCB,1.337
+STM32,STM32F405RGTx,STM32F405RGT6,STMicroelectronics,Microcontrollers (MCU/MPU/SOC),C15742,https://jlcpcb.com/partdetail/STMicroelectronics-STM32F405RGT6/C15742,Extended,2,2 JLCPCB,13.5334
+Crystal 25Mhz,Crystal,XXCEELNANF-25MHZ,TAITIEN Elec,Crystals,C117869,https://jlcpcb.com/partdetail/TAITIENElec-XXCEELNANF25MHZ/C117869,Extended,5,5 JLCPCB,0.7455
+,,,,,,,,,Total:,30.12

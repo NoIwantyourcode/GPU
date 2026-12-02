@@ -1,0 +1,11 @@
+JLCPCB BOM Tool - BOM Matching,,,,,,,,,,,,
+BOM name?bom-JLCPCB Assembly Order.xlsx,,,Download Time?2026-12-02 18:58:10,,,,,,,,,
+PCB Assembled Qty?5,,,Est. Total Price?39.0005,,,,,,,,,
+Your BOM,,,,,,,Order Information,,,,,
+Designator,Comment,Footprint,JLCPCB Part #,Part # ,Category,Warning,JLCPCB Part #,Product link,Lib Type,Qty,Source,Total Price ($)
+Capacitor,18pF,402,,0402CG180J500NT,Multilayer Ceramic Capacitors MLCC - SMD/SMT,,C1549,https://jlcpcb.com/partdetail/1901-0402CG180J500NT/C1549,Basic,170,170 JLCPCB,0.306
+Capacitor,100nF,402,,CL05B104KO5NNNC,Multilayer Ceramic Capacitors MLCC - SMD/SMT,,C1525,https://jlcpcb.com/partdetail/1877-CL05B104KO5NNNC/C1525,Basic,175,175 JLCPCB,0.3675
+Resistor,10K,402,,0402WGF1002TCE,Chip Resistor - Surface Mount,,C25744,https://jlcpcb.com/partdetail/26487-0402WGF1002TCE/C25744,Basic,95,95 JLCPCB,0.095
+CH572D,~,QFN-20-1EP_3x3mm_P0.4mm_EP1.65x1.65mm,,CH572D,,,C46597863,https://jlcpcb.com/partdetail/WCH_Jiangsu_Qin_Heng-CH572D/C46597863,Extended,80,80 JLCPCB,21.896
+Crystals,32Mhz,Crystal_SMD_2520-4Pin_2.5x2.0mm,,XYDCELNANF-32M,Crystals,,C124330,https://jlcpcb.com/partdetail/TAITIENElec-XYDCELNANF32M/C124330,Extended,80,80 JLCPCB,16.336
+,,,,,,,,,,,Total:,39
