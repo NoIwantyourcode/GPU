@@ -3641,7 +3641,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:Crystal_GND23"
+		(symbol "Device:Crystal_GND24"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -3662,7 +3662,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "Crystal_GND23"
+			(property "Value" "Crystal_GND24"
 				(at 3.175 3.175 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3695,7 +3695,7 @@
 					)
 				)
 			)
-			(property "Description" "Four pin crystal, GND on pins 2 and 3"
+			(property "Description" "Four pin crystal, GND on pins 2 and 4"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3750,7 +3750,7 @@
 					)
 				)
 			)
-			(symbol "Crystal_GND23_0_1"
+			(symbol "Crystal_GND24_0_1"
 				(polyline
 					(pts
 						(xy -2.54 2.286) (xy -2.54 3.556) (xy 2.54 3.556) (xy 2.54 2.286)
@@ -3847,7 +3847,7 @@
 					)
 				)
 			)
-			(symbol "Crystal_GND23_1_1"
+			(symbol "Crystal_GND24_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 1.27)
@@ -3885,10 +3885,9 @@
 					)
 				)
 				(pin passive line
-					(at 0 -5.08 90)
+					(at 3.81 0 180)
 					(length 1.27)
-					(hide yes)
-					(name "G"
+					(name "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3904,9 +3903,10 @@
 					)
 				)
 				(pin passive line
-					(at 3.81 0 180)
+					(at 0 -5.08 90)
 					(length 1.27)
-					(name "4"
+					(hide yes)
+					(name "G"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -7533,16 +7533,16 @@
 		(uuid "346e4469-2106-413d-9dcf-03c860e54a9e")
 	)
 	(junction
+		(at 85.09 284.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "34abb4f8-6c77-400f-be1f-e4fdd13b1d98")
+	)
+	(junction
 		(at 128.27 259.08)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3a22e8bc-d769-46eb-9bcf-1a606550260a")
-	)
-	(junction
-		(at 85.09 292.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3b56dc7d-a53f-438c-96ab-d29a3811cc06")
 	)
 	(junction
 		(at 487.68 133.35)
@@ -7695,6 +7695,12 @@
 		(uuid "8c6b60de-4018-469e-8679-73ac66b9c5ff")
 	)
 	(junction
+		(at 85.09 292.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8e5d8290-8054-4ff8-830c-561546cccaea")
+	)
+	(junction
 		(at 467.36 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7783,12 +7789,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "daf96a05-2fce-4cae-9ac8-455d709cc926")
-	)
-	(junction
-		(at 85.09 284.48)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e064f275-807c-4835-bd36-c59d15ada330")
 	)
 	(junction
 		(at 106.68 262.89)
@@ -8492,6 +8492,16 @@
 	)
 	(wire
 		(pts
+			(xy 85.09 292.1) (xy 100.33 292.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ed3b06d-31ab-4246-b4fc-41aff0756e2b")
+	)
+	(wire
+		(pts
 			(xy 161.29 93.98) (xy 175.26 93.98)
 		)
 		(stroke
@@ -8622,7 +8632,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 292.1) (xy 100.33 292.1)
+			(xy 68.58 292.1) (xy 85.09 292.1)
 		)
 		(stroke
 			(width 0)
@@ -9349,16 +9359,6 @@
 			(type default)
 		)
 		(uuid "2d23d5c3-bba1-4fbb-a32f-4adc3a7d05c1")
-	)
-	(wire
-		(pts
-			(xy 68.58 284.48) (xy 85.09 284.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2d619256-3638-43ef-8387-9e46592ba0a9")
 	)
 	(wire
 		(pts
@@ -10469,16 +10469,6 @@
 			(type default)
 		)
 		(uuid "542ac764-22b9-400a-bd04-582163efc6f4")
-	)
-	(wire
-		(pts
-			(xy 68.58 292.1) (xy 85.09 292.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "54b5dca4-8add-4b19-b44e-d1b23f3930e5")
 	)
 	(wire
 		(pts
@@ -13392,7 +13382,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 284.48) (xy 100.33 284.48)
+			(xy 68.58 284.48) (xy 85.09 284.48)
 		)
 		(stroke
 			(width 0)
@@ -13949,6 +13939,16 @@
 			(type default)
 		)
 		(uuid "cc0e7079-cf48-40c7-965f-960e87e20a22")
+	)
+	(wire
+		(pts
+			(xy 85.09 284.48) (xy 100.33 284.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc2f2f53-61b0-438f-8985-288828f6901a")
 	)
 	(wire
 		(pts
@@ -27742,6 +27742,116 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:Crystal_GND24")
+		(at 85.09 288.29 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "673134a2-2991-42bf-b0cf-4c976615771c")
+		(property "Reference" "Y1"
+			(at 90.17 287.0199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Crystal_GND24"
+			(at 90.17 289.5599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm"
+			(at 85.09 288.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 85.09 288.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Four pin crystal, GND on pins 2 and 4"
+			(at 85.09 288.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property private "KLC_S3.3" "The rectangle is not a symbol body but a graphical element"
+			(at 72.39 288.29 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property private "KLC_S4.1" "Some pins are on 50mil grid to make the symbol small"
+			(at 69.85 288.29 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3804bf9a-2ad8-4e60-a960-e4a4ec16f154")
+		)
+		(pin "4"
+			(uuid "45a312b9-66d0-485b-a32f-daec3581c10f")
+		)
+		(pin "3"
+			(uuid "5aa059b5-3dd7-45cf-a15d-3ffece27de01")
+		)
+		(pin "1"
+			(uuid "56dea260-f1fe-4a78-bec8-aafe57d7012d")
+		)
+		(instances
+			(project "carrier board"
+				(path "/3c8d1cae-943f-4431-afc0-a7f383129c5c"
+					(reference "Y1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 469.9 248.92 90)
 		(unit 1)
@@ -38790,115 +38900,6 @@
 			(project "carrier board"
 				(path "/3c8d1cae-943f-4431-afc0-a7f383129c5c"
 					(reference "#PWR0122")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Crystal_GND23")
-		(at 85.09 288.29 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d90e9980-414a-4836-b2dd-830c9a242310")
-		(property "Reference" "Y2"
-			(at 89.916 287.274 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Crystal"
-			(at 89.916 289.814 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm"
-			(at 85.09 288.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 85.09 288.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Four pin crystal, GND on pins 2 and 3"
-			(at 85.09 288.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property private "KLC_S3.3" "The rectangle is not a symbol body but a graphical element"
-			(at 72.39 288.29 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property private "KLC_S4.1" "Some pins are on 50mil grid to make the symbol small"
-			(at 69.85 288.29 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "13f2f946-8aaf-4157-8ce7-9af1d38bc00f")
-		)
-		(pin "1"
-			(uuid "3b25df84-17e3-4edf-becb-6ade94e98d0b")
-		)
-		(pin "3"
-			(uuid "8f443fee-b090-434f-8a02-71f7f2c1ed70")
-		)
-		(pin "4"
-			(uuid "4e451be0-b827-4366-9866-f1794e671b30")
-		)
-		(instances
-			(project "carrier board"
-				(path "/3c8d1cae-943f-4431-afc0-a7f383129c5c"
-					(reference "Y2")
 					(unit 1)
 				)
 			)

@@ -59,9 +59,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.8,
-          "height": 1.27,
-          "width": 1.27
+          "drill": 0.0,
+          "height": 1.65,
+          "width": 1.65
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -119,10 +119,6 @@
         ],
         [
           "starved_thermal|254500000|156480000|1885e515-a006-477e-a3b9-499318a84f7c|afc6b30f-eb6f-4da7-af10-e12aa6a210e0|F.Cu",
-          ""
-        ],
-        [
-          "starved_thermal|259700000|147620000|1885e515-a006-477e-a3b9-499318a84f7c|018430b1-a032-4434-aea8-f3d62d74a3c2|F.Cu",
           ""
         ]
       ],
@@ -760,7 +756,7 @@
         "uuid": "2aea8b31-8aa8-461f-862f-aa99b22a69a0"
       }
     ],
-    "used_designators": "U1-16,#PWR1-110,Y1-16,C1-64,J1-2,R1-16,TP1-50",
+    "used_designators": "U1-16,#PWR1-126,Y1-16,C1-64,J1-2,R1-16,TP1-50",
     "variants": []
   },
   "sheets": [
