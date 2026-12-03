@@ -13,14 +13,13 @@
 #define CMD_TEXT_INFO      0x14
 #define CMD_READ_TEXT      0x15
 
-// ASCII Grayscale Ramp (Dark to Light)
 static const char ASCII_PALETTE[] = " .:-=+*#%@";
 #define PALETTE_SIZE (sizeof(ASCII_PALETTE) - 1U)
 
 static uint8_t  pixel_buffer[PIXEL_BUF_SIZE];
 static char     text_buffer[TEXT_BUF_SIZE];
 static uint16_t text_length = 0U;
-static uint8_t  gpu_state = 1U; // 0=Busy, 1=Ready
+static uint8_t  gpu_state = 1U;
 
 static uint16_t img_width = 0U;
 static uint16_t slice_height = 0U;
@@ -28,7 +27,6 @@ static uint16_t slice_height = 0U;
 static uint8_t rx_buf[SPI_REQ_MAX];
 static uint8_t tx_buf[SPI_RESP_MAX];
 
-// Standard CRC16-CCITT matching the STM32 Master
 uint16_t CRC16_CCITT(const uint8_t *data, uint32_t len) {
     uint16_t crc = 0xFFFFU;
     for (uint32_t i = 0U; i < len; i++) {
@@ -40,7 +38,6 @@ uint16_t CRC16_CCITT(const uint8_t *data, uint32_t len) {
     return crc;
 }
 
-// Convert RGB565LE pixel to ASCII luminance character
 char PixelToAscii(uint16_t rgb565) {
     uint8_t r = (rgb565 >> 11) & 0x1FU;
     uint8_t g = (rgb565 >> 5)  & 0x3FU;
@@ -55,7 +52,7 @@ char PixelToAscii(uint16_t rgb565) {
 }
 
 void Render_Slice_To_Ascii(void) {
-    gpu_state = 0U; // Set Busy
+    gpu_state = 0U;
     uint32_t total_pixels = (uint32_t)img_width * slice_height;
     uint32_t out_idx = 0U;
 
@@ -70,11 +67,11 @@ void Render_Slice_To_Ascii(void) {
     }
 
     text_length = (uint16_t)out_idx;
-    gpu_state = 1U; // Set Ready
+    gpu_state = 1U;
 }
 
 void Process_SPI_Command(uint8_t *req, uint16_t req_len) {
-    if ((req[0] != 0xC3U) || (req[1] != 0x3CU)) return; // Validate Sync
+    if ((req[0] != 0xC3U) || (req[1] != 0x3CU)) return;
 
     uint8_t cmd = req[3];
     uint16_t sequence = (uint16_t)req[4] | ((uint16_t)req[5] << 8U);
@@ -84,7 +81,7 @@ void Process_SPI_Command(uint8_t *req, uint16_t req_len) {
     tx_buf[0] = 0xACU; tx_buf[1] = 0x5AU;
     tx_buf[2] = 0x01U; tx_buf[3] = cmd;
     tx_buf[4] = (uint8_t)sequence; tx_buf[5] = (uint8_t)(sequence >> 8U);
-    tx_buf[6] = 0x00U; // Status OK
+    tx_buf[6] = 0x00U;
 
     uint16_t resp_payload_len = 0U;
 
@@ -129,7 +126,7 @@ void Process_SPI_Command(uint8_t *req, uint16_t req_len) {
             break;
         }
         default:
-            tx_buf[6] = 0x01U; // Error flag
+            tx_buf[6] = 0x01U;
             break;
     }
 
@@ -143,13 +140,11 @@ void Process_SPI_Command(uint8_t *req, uint16_t req_len) {
 }
 
 int main(void) {
-    SetSysClock(CLK_SOURCE_HSE_PLL_60MHz); // Updated to valid CH57x clock macro
+    SetSysClock(CLK_SOURCE_HSE_PLL_60MHz);
     
-    // Initialize SPI peripheral pins on GPIOA configuration
     GPIOA_ModeCfg(GPIO_Pin_12 | GPIO_Pin_13 | GPIO_Pin_14 | GPIO_Pin_15, GPIO_ModeIN_PU);
     SPI_SlaveInit();
 
-    // Suppress unused warning temporarily until DMA/interrupt ingestion is wired
     (void)rx_buf;
 
     while (1) {
