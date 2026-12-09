@@ -71,7 +71,7 @@ void Render_Slice_To_Ascii(void) {
 }
 
 void Process_SPI_Command(uint8_t *req, uint16_t req_len) {
-    if ((req[0] != 0xC3U) || (req[1] != 0x3CU)) return;
+    if ((req_len < 10U) || (req[0] != 0xC3U) || (req[1] != 0x3CU) || (req[2] != 0x01U)) return;
 
     uint8_t cmd = req[3];
     uint16_t sequence = (uint16_t)req[4] | ((uint16_t)req[5] << 8U);
@@ -85,7 +85,18 @@ void Process_SPI_Command(uint8_t *req, uint16_t req_len) {
 
     uint16_t resp_payload_len = 0U;
 
-    switch (cmd) {
+    if ((uint32_t)(8U + payload_len + 2U) > req_len) {
+        tx_buf[6] = 0x02U;
+    } else {
+        uint16_t rx_crc = (uint16_t)req[8U + payload_len] | ((uint16_t)req[9U + payload_len] << 8U);
+        uint16_t calc_crc = CRC16_CCITT(req, (uint32_t)(8U + payload_len));
+        if (rx_crc != calc_crc) {
+            tx_buf[6] = 0x02U;
+        }
+    }
+
+    if (tx_buf[6] == 0x00U) {
+        switch (cmd) {
         case CMD_BEGIN_REGION:
             img_width = (uint16_t)payload[0] | ((uint16_t)payload[1] << 8U);
             slice_height = (uint16_t)payload[6] | ((uint16_t)payload[7] << 8U);
@@ -128,6 +139,7 @@ void Process_SPI_Command(uint8_t *req, uint16_t req_len) {
         default:
             tx_buf[6] = 0x01U;
             break;
+        }
     }
 
     tx_buf[7] = (uint8_t)resp_payload_len;

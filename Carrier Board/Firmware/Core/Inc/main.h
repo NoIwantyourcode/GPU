@@ -57,16 +57,29 @@ typedef uint8_t (*GPU_UsbTransmitFn)(uint8_t *buffer, uint16_t length);
 typedef uint8_t (*GPU_UsbArmRxFn)(void);
 
 void GPU_CDC_BindTransport(GPU_UsbTransmitFn transmit, GPU_UsbArmRxFn arm_rx);
-int8_t CDC_Receive_FS(uint8_t *buffer, uint32_t *length);
-int8_t CDC_TransmitCplt_FS(uint8_t *buffer, uint32_t *length, uint8_t endpoint);
-void Select_M2_Slot(uint8_t slot_index);
+int8_t GPU_USB_OnRx(const uint8_t *buffer, uint32_t length);
+void GPU_USB_OnTxComplete(void);
+void Select_M2_Chip(uint8_t slot_index, uint8_t chip_index);
 
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
 
 /* USER CODE BEGIN Private defines */
+#define GPU_ADDR0_Pin         GPIO_PIN_0
+#define GPU_ADDR0_GPIO_Port   GPIOC
+#define GPU_ADDR1_Pin         GPIO_PIN_1
+#define GPU_ADDR1_GPIO_Port   GPIOC
+#define GPU_ADDR2_Pin         GPIO_PIN_2
+#define GPU_ADDR2_GPIO_Port   GPIOC
 
+#define GPU_DEC_ALL_Pins      (GPIO_PIN_3 | GPIO_PIN_4 | GPIO_PIN_5 | GPIO_PIN_6 | \
+                               GPIO_PIN_7 | GPIO_PIN_8 | GPIO_PIN_9 | GPIO_PIN_10 | \
+                               GPIO_PIN_11 | GPIO_PIN_12)
+#define GPU_DEC_GPIO_Port     GPIOC
+
+#define GPU_LED_Pin           GPIO_PIN_2
+#define GPU_LED_GPIO_Port     GPIOD
 /* USER CODE END Private defines */
 
 #ifdef __cplusplus

@@ -15301,7 +15301,7 @@
 				)
 			)
 		)
-		(property "Value" "Crystal_GND24"
+		(property "Value" "25Mhz"
 			(at 0 2.45 0)
 			(layer "F.Fab")
 			(uuid "51c3aa7d-a9f8-4605-92de-babef9bff9fc")

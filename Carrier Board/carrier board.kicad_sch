@@ -27764,7 +27764,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Crystal_GND24"
+		(property "Value" "25Mhz"
 			(at 90.17 289.5599 90)
 			(show_name no)
 			(do_not_autoplace no)
