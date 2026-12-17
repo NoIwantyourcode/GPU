@@ -7569,6 +7569,12 @@
 		(uuid "4cff733e-25f4-4ce7-9ef9-317da9f31fe2")
 	)
 	(junction
+		(at 457.2 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "55679ff7-913e-47df-955c-4c99c0be2169")
+	)
+	(junction
 		(at 347.98 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7791,16 +7797,16 @@
 		(uuid "daf96a05-2fce-4cae-9ac8-455d709cc926")
 	)
 	(junction
+		(at 435.61 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "df7b327f-dbdd-423c-910b-23bd15549cf6")
+	)
+	(junction
 		(at 106.68 262.89)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e817fa40-77ee-411a-b09d-223b9659f7e3")
-	)
-	(junction
-		(at 457.2 118.11)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "eb19e270-4886-495c-aafb-06a922522ee3")
 	)
 	(junction
 		(at 90.17 276.86)
@@ -9422,6 +9428,16 @@
 	)
 	(wire
 		(pts
+			(xy 420.37 120.65) (xy 424.18 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f922291-763e-41ce-b583-77d73f1d1d76")
+	)
+	(wire
+		(pts
 			(xy 358.14 153.67) (xy 374.65 153.67)
 		)
 		(stroke
@@ -9452,7 +9468,7 @@
 	)
 	(wire
 		(pts
-			(xy 448.31 123.19) (xy 474.98 123.19)
+			(xy 435.61 123.19) (xy 439.42 123.19)
 		)
 		(stroke
 			(width 0)
@@ -12652,7 +12668,7 @@
 	)
 	(wire
 		(pts
-			(xy 448.31 123.19) (xy 448.31 118.11)
+			(xy 435.61 123.19) (xy 435.61 120.65)
 		)
 		(stroke
 			(width 0)
@@ -12852,7 +12868,7 @@
 	)
 	(wire
 		(pts
-			(xy 457.2 118.11) (xy 448.31 118.11)
+			(xy 457.2 118.11) (xy 435.61 118.11)
 		)
 		(stroke
 			(width 0)
@@ -13499,6 +13515,16 @@
 			(type default)
 		)
 		(uuid "ba9ddb82-cbf9-4f65-96f6-a2320cc797fa")
+	)
+	(wire
+		(pts
+			(xy 429.26 120.65) (xy 435.61 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb0d26f1-5037-4142-b102-eca5e800ae80")
 	)
 	(wire
 		(pts
@@ -14822,6 +14848,16 @@
 	)
 	(wire
 		(pts
+			(xy 444.5 123.19) (xy 474.98 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eeea9321-87bf-404d-b337-e73a45ab4055")
+	)
+	(wire
+		(pts
 			(xy 156.21 153.67) (xy 172.72 153.67)
 		)
 		(stroke
@@ -15029,6 +15065,16 @@
 			(type default)
 		)
 		(uuid "f6c6374d-e7dc-4f31-9c2f-465b211636d8")
+	)
+	(wire
+		(pts
+			(xy 435.61 120.65) (xy 435.61 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7185405-777f-4731-9907-34b91e0905a9")
 	)
 	(wire
 		(pts
@@ -16581,7 +16627,7 @@
 		(uuid "5db69890-7ce0-44fd-ba6f-f4432dde2d8a")
 	)
 	(label "VBUS"
-		(at 448.31 118.11 0)
+		(at 435.61 118.11 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -24369,6 +24415,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small")
+		(at 441.96 123.19 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "49d3f768-95c6-4a45-a34b-def3c986e7bd")
+		(property "Reference" "R25"
+			(at 438.404 122.174 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "100K"
+			(at 446.532 121.92 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 441.96 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 441.96 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 441.96 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "37b6f56f-c310-4da5-a514-c6cb0eb9fa8e")
+		)
+		(pin "2"
+			(uuid "5f7fd48b-db9a-4af1-b6ed-9d50218232a0")
+		)
+		(instances
+			(project "carrier board"
+				(path "/3c8d1cae-943f-4431-afc0-a7f383129c5c"
+					(reference "R25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 78.74 288.29 270)
 		(unit 1)
@@ -25357,6 +25482,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 420.37 120.65 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "511ce0fc-9bf7-48ac-b703-16044068b014")
+		(property "Reference" "#PWR0178"
+			(at 414.02 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 416.56 120.6499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 420.37 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 420.37 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 420.37 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ea94c39c-e45c-4ec2-b6de-2570dbe043c9")
+		)
+		(instances
+			(project "carrier board"
+				(path "/3c8d1cae-943f-4431-afc0-a7f383129c5c"
+					(reference "#PWR0178")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D_Small")
 		(at 504.19 137.16 180)
 		(unit 1)
@@ -25452,6 +25656,85 @@
 			(project "carrier board"
 				(path "/3c8d1cae-943f-4431-afc0-a7f383129c5c"
 					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 426.72 120.65 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "54354d62-3856-413a-a6f4-53696509b9f2")
+		(property "Reference" "R26"
+			(at 423.164 119.634 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "36K"
+			(at 430.53 119.634 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 426.72 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 426.72 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 426.72 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "87150d80-5753-491c-a144-c25f4bdc4abb")
+		)
+		(pin "2"
+			(uuid "9d80c698-e67e-4db4-b944-8e11280ba88e")
+		)
+		(instances
+			(project "carrier board"
+				(path "/3c8d1cae-943f-4431-afc0-a7f383129c5c"
+					(reference "R26")
 					(unit 1)
 				)
 			)
