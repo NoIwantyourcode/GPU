@@ -78,7 +78,7 @@
       ],
       "drc_exclusions": [
         [
-          "unconnected_items|127650000|89700000|F.Cu|4|e175c31e-1b9a-4ce1-b110-fd993fcee54d|c4aefc6b-d250-418f-995e-db701acdc51f",
+          "unconnected_items|127650000|89700000|F.Cu|4|e175c31e-1b9a-4ce1-b110-fd993fcee54d|7b4903e8-188e-48f5-b0ec-433a5d66980f",
           ""
         ],
         [
